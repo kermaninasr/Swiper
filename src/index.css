@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* برای تغییر رنگ و موقعیت دکمه‌ها در Tailwind */
+.mySwiper .swiper-button-prev,
+.mySwiper .swiper-button-next {
+  color: #0a5223 !important; /* رنگ آبی Tailwind */
+  top: 50% !important;
+  padding: 10px;
+  border-radius: 50%;
+  transform: translateY(-10%) !important;
+  background-color: azure;
+  /* در صورت نیاز اندازه را هم تنظیم کنید */
+  font-size: 20px !important;
+}
